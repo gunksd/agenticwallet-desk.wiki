@@ -1,1 +1,1 @@
-本项目用于学习与自用自动化，链上交易有风险，不构成投资建议。 · [MIT License](https://github.com/gunksd/agenticwallet-desk/blob/main/LICENSE)
+<p align="center"><sub>⚠️ 本项目用于学习与自用自动化，链上交易有风险，不构成投资建议 · <a href="https://github.com/gunksd/agenticwallet-desk/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/gunksd/agenticwallet-desk">gunksd/agenticwallet-desk</a></sub></p>
